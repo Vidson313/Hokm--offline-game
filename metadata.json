@@ -1,0 +1,6 @@
+{
+  "name": "حکم اصیل ایرانی",
+  "description": "بازی حکم آفلاین حرفه‌ای با تم فرش ایرانی، خوشنویسی اصیل، قوانین کُت و حاکم‌کُت و هوش مصنوعی چندسطحی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
